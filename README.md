@@ -2,6 +2,8 @@
 
 **Academic security assessment | November 2026 | Jack W. Danford Jr.**
 
+**CSIS-3333 capstone grade:** 400/400 (100%)
+
 ## Overview
 
 I assessed an intentionally vulnerable web application supplied for an Austin Community College cybersecurity capstone. The fictional client, ACME Insights, needed a plain-language assessment of browser-accessible information and search-input handling before considering comparable functionality for sensitive use.
